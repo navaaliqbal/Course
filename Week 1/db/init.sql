@@ -1,0 +1,7 @@
+use todo_db;
+CREATE TABLE tasks (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    `desc` TEXT,
+    done BOOLEAN NOT NULL DEFAULT FALSE
+);
